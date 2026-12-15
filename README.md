@@ -69,7 +69,7 @@ Encontrei uma paixão muito grande pela área de **Web Design**, **Desenvolvimen
 ---
 
   <div align=center>
-      <img width="140" height="200" src="https://github.com/user-attachments/assets/fe1842d4-a83a-484b-9ae3-a6f10f6a4357" />  
+      <img width="580" height="1000" src="https://github.com/user-attachments/assets/fe1842d4-a83a-484b-9ae3-a6f10f6a4357" />  
   </div>
 
 <h1 align=center>
