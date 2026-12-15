@@ -17,10 +17,10 @@
 <img height="45px" src="https://cdn-icons-png.flaticon.com/128/2420/2420464.png" alt="Parcel">
 <img height="45px" src="https://cdn-icons-png.flaticon.com/128/15466/15466163.png" alt="Git">
 <img height="45px" src="https://cdn-icons-png.flaticon.com/128/3459/3459528.png" alt="React">
-<img height="45px" src="https://cdn-icons-png.flaticon.com/128/16763/16763261.png" alt="TypeScript">
+<img height="45px" src="https://github.com/user-attachments/assets/d2367c4f-f1f9-44db-bd7a-00fc7ce1b8e2" alt="TypeScript">
 ≫─
 
-## - Olá! Meu nome é João Vitor do Prado, e este é meu perfil do GitHub. 👋
+## - Olá! Meu nome é João Vitor do Prado, e este é meu perfil do GitHub!👋
 
 </div>
 
