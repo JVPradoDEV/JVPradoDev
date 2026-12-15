@@ -69,9 +69,9 @@ Encontrei uma paixão muito grande pela área de **Web Design**, **Desenvolvimen
 ---
 
   <div align=center>
-      <img width="280" height="500" src="https://github.com/user-attachments/assets/fe1842d4-a83a-484b-9ae3-a6f10f6a4357" />  
+   <img width="280" height="500" src="https://github.com/user-attachments/assets/fe1842d4-a83a-484b-9ae3-a6f10f6a4357" />  
+   <img width="280" height="400" alt="ralsei-deltarune" src="https://github.com/user-attachments/assets/401aede9-5f65-42b9-a6ce-b70570740f71" />
   </div>
-  <img width="280" height="400" alt="ralsei-deltarune" src="https://github.com/user-attachments/assets/401aede9-5f65-42b9-a6ce-b70570740f71" />
 
 
 <h1 align=center>
