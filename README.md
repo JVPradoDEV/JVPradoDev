@@ -30,7 +30,7 @@
 
 Sou um programador **Front-End JÚNIOR** e uso esta plataforma para fins de estudo e, futuramente, profissionais.
 
-Encontrei uma paixão muito grande pela área de **Web Design**, **Desenvolvimento Web** e **Front-End** em geral, e pretendo me desenvolver cada vez mais nela!
+Encontrei uma paixão muito grande pela área de **Web Design**, **Desenvolvimento Web** e **Front-End** em geral, e pretendo me desenvolver cada vez mais nela via projetos próprios, colaborações, e entre outras oportunidades de desenvolvimento na área da programação/tecnologia.
 
 - 🔭 Atualmente estudando: `React`, `TypeScript`
 - 🔎 Focado em: Front-End e Web Design
@@ -69,9 +69,8 @@ Encontrei uma paixão muito grande pela área de **Web Design**, **Desenvolvimen
 ---
 
   <div align=center>
-      <img width="140" height="200" src="https://github.com/user-attachments/assets/d88245d5-c31a-444d-9d51-635c7203f93e" />  
+      <img width="140" height="200" src="https://github.com/user-attachments/assets/fe1842d4-a83a-484b-9ae3-a6f10f6a4357" />  
   </div>
-
 
 <h1 align=center>
   •────•───────•────••────•───────•────•
